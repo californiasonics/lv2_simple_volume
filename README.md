@@ -3,6 +3,12 @@
 A one-knob, one-footswitch volume pedal, written to explain how an LV2 plugin
 is built and added to MOD. From the californiasonics YouTube channel.
 
+## Watch the video
+
+[![Building an LV2 volume pedal for MOD / pi-Stomp](https://img.youtube.com/vi/yEqyA-xd0Q4/hqdefault.jpg)](https://youtu.be/yEqyA-xd0Q4)
+
+The video walks through every file in this repo: https://youtu.be/yEqyA-xd0Q4
+
 ## Files
 
 | File | What it does |
